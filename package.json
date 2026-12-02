@@ -1,5 +1,5 @@
 {
-  "name": "@troop.com/tiptap-react-render",
+  "name": "@mashiromashi/tiptap-react-render",
   "version": "0.1.0",
   "description": "Render TipTap JSON in React without the editor!",
   "scripts": {
