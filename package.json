@@ -1,10 +1,11 @@
 {
   "name": "@troop.com/tiptap-react-render",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "description": "Render TipTap JSON in React without the editor!",
   "scripts": {
     "rollup": "rollup -c",
-    "test": "jest"
+    "test": "jest",
+    "prepublishOnly": "rollup -c"
   },
   "author": "troop.com",
   "license": "MIT",
@@ -40,6 +41,12 @@
   "types": "dist/index.d.ts",
   "repository": {
     "type": "git",
-    "url": "https://github.com/troop-dev/tiptap-react-render"
+    "url": "git+https://github.com/mashiromashi/tiptap-react-render.git"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

@@ -8,6 +8,9 @@ const packageJson = require("./package.json");
 export default [
   {
     input: "src/index.ts",
+    // React comes from the app (peerDependency); bundling a copy breaks when
+    // the app's React marks elements differently (React 17 vs 19).
+    external: ["react", "react/jsx-runtime"],
     output: [
       {
         file: packageJson.main,
